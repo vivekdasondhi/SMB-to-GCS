@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Alex Morgan — Resume</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <!-- Top Action Bar (hidden when printing) -->
+  <header class="toolbar no-print">
+    <div class="toolbar-inner">
+      <div class="toolbar-brand">
+        <span class="status-dot" id="resume-status-dot"></span>
+        <span class="toolbar-status" id="resume-status-text">Template Mode — Ready for your resume</span>
+      </div>
+      <div class="toolbar-actions">
+        <button type="button" class="btn btn-secondary" id="open-upload-btn">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+            <polyline points="17 8 12 3 7 8" />
+            <line x1="12" y1="3" x2="12" y2="15" />
+          </svg>
+          Upload Resume
+        </button>
+        <button type="button" class="btn btn-secondary" id="view-pdf-btn" hidden>
+          View Uploaded PDF
+        </button>
+        <button type="button" class="btn btn-secondary" id="print-btn">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <polyline points="6 9 6 2 18 2 18 9" />
+            <path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2" />
+            <rect x="6" y="14" width="12" height="8" />
+          </svg>
+          Print / Save PDF
+        </button>
+        <button type="button" class="btn-icon" id="theme-toggle" aria-label="Toggle color theme"
+          title="Toggle dark/light mode">
+          <svg class="icon-sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+            stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="5" />
+            <line x1="12" y1="1" x2="12" y2="3" />
+            <line x1="12" y1="21" x2="12" y2="23" />
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64" />
+            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78" />
+            <line x1="1" y1="12" x2="3" y2="12" />
+            <line x1="21" y1="12" x2="23" y2="12" />
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36" />
+            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22" />
+          </svg>
+          <svg class="icon-moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+            stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Resume Sheet -->
+  <main class="page-wrapper">
+    <article class="resume-sheet" id="resume-sheet">
+      <!-- Header / Hero -->
+      <section class="resume-header">
+        <div class="header-main">
+          <h1 class="candidate-name" id="r-name">Alex Morgan</h1>
+          <p class="candidate-title" id="r-title">Senior Software Engineer &amp; Systems Architect</p>
+          <p class="candidate-summary" id="r-summary">
+            Engineer with 7+ years of experience designing resilient distributed systems, developer tooling, and clean
+            user interfaces. Focused on measurable reliability, pragmatic architecture, and mentoring high-performing
+            teams.
+          </p>
+        </div>
+        <ul class="contact-list" id="r-contacts">
+          <!-- Populated by app.js -->
+        </ul>
+      </section>
+
+      <hr class="divider" />
+
+      <!-- Experience -->
+      <section class="resume-section" id="sec-experience">
+        <h2 class="section-heading">Experience</h2>
+        <div class="timeline" id="r-experience">
+          <!-- Populated by app.js -->
+        </div>
+      </section>
+
+      <!-- Projects -->
+      <section class="resume-section" id="sec-projects">
+        <h2 class="section-heading">Selected Projects</h2>
+        <div class="projects-grid" id="r-projects">
+          <!-- Populated by app.js -->
+        </div>
+      </section>
+
+      <!-- Skills & Education Two-Column -->
+      <div class="two-col-section">
+        <section class="resume-section" id="sec-skills">
+          <h2 class="section-heading">Skills</h2>
+          <div class="skills-list" id="r-skills">
+            <!-- Populated by app.js -->
+          </div>
+        </section>
+
+        <section class="resume-section" id="sec-education">
+          <h2 class="section-heading">Education</h2>
+          <div class="education-list" id="r-education">
+            <!-- Populated by app.js -->
+          </div>
+        </section>
+      </div>
+    </article>
+
+    <!-- Embedded PDF Viewer (shown when user uploads a PDF and switches to PDF view) -->
+    <section class="pdf-viewer-card no-print" id="pdf-viewer-card" hidden>
+      <div class="pdf-viewer-header">
+        <div>
+          <strong id="pdf-filename">resume.pdf</strong>
+          <span class="pdf-meta" id="pdf-filesize"></span>
+        </div>
+        <div class="pdf-viewer-actions">
+          <a class="btn btn-secondary" id="pdf-download-link" download="resume.pdf">Download PDF</a>
+          <button type="button" class="btn btn-secondary" id="close-pdf-btn">Back to Web Resume</button>
+        </div>
+      </div>
+      <iframe id="pdf-iframe" title="Uploaded Resume PDF" class="pdf-iframe"></iframe>
+    </section>
+  </main>
+
+  <!-- Upload Modal -->
+  <div class="modal-backdrop no-print" id="upload-modal" hidden role="dialog" aria-modal="true"
+    aria-labelledby="modal-title">
+    <div class="modal-card">
+      <div class="modal-header">
+        <h2 id="modal-title">Upload Your Resume</h2>
+        <button type="button" class="btn-icon" id="close-modal-btn" aria-label="Close modal">&times;</button>
+      </div>
+      <p class="modal-subtitle">
+        Upload a <strong>PDF</strong> to preview and attach it to this page, or upload a <strong>JSON</strong> resume
+        file to populate every section automatically.
+      </p>
+
+      <div class="drop-zone" id="drop-zone" tabindex="0">
+        <input type="file" id="file-input" accept=".pdf,.json,application/pdf,application/json" hidden />
+        <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+          stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" />
+          <polyline points="14 2 14 8 20 8" />
+          <line x1="12" y1="18" x2="12" y2="12" />
+          <line x1="9" y1="15" x2="12" y2="12" />
+          <line x1="15" y1="15" x2="12" y2="12" />
+        </svg>
+        <p class="drop-title">Drag &amp; drop your <code>.pdf</code> or <code>.json</code> file here</p>
+        <p class="drop-hint">or <button type="button" class="link-btn" id="browse-btn">browse from your
+            computer</button></p>
+      </div>
+
+      <div class="upload-feedback" id="upload-feedback" hidden></div>
+
+      <div class="modal-footer">
+        <button type="button" class="btn btn-ghost" id="download-template-btn">Download JSON Template</button>
+        <button type="button" class="btn btn-ghost" id="reset-demo-btn">Reset to Sample</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+
+</html>
